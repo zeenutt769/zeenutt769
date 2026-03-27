@@ -1,120 +1,64 @@
-<h1 align="center">🚀 Hi, I'm Amit Mohanta 👋</h1>
-<h3 align="center">AI Product Builder → Full-Stack Developer in Progress 🔥</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+AI+Powered+Web+Apps;React+%7C+Supabase+%7C+OpenAI;Spiritual+Tech+Explorer;From+Ideas+to+Real+Products;Future+SaaS+Founder" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=amit-mohanta&label=Profile%20Views&color=0ea5e9&style=flat" />
-</p>
+<h1 align="center">Hi, I'm Amit Mohanta 👋</h1>
+<h3 align="center">Full-Stack Developer (Learning) | Interested in AI & Web Development</h3>
 
 ---
 
-## 👀 Quick Recruiter Scan (10 seconds)
+## About Me
 
-- 🤖 AI-integrated Web Applications
-- ⚛️ React + Vite Frontend Development
-- 🗄️ Supabase (Auth + Database + Vector DB)
-- 🔥 OpenAI API & RAG-based Systems
-- 🚀 Building real startup-style projects
-
----
-
-## 🚀 About Me
-
-I enjoy building **AI-powered web applications that solve meaningful problems**.  
-Currently working on projects like:
-
-- 🌸 AI Spiritual Assistant inspired by Bhagavad Gita
-- ♟️ Interactive Web-based Chess Game
-- 📊 Prediction & AI-based tools
-
-I focus on:
-- Clean UI
-- Functional backend logic
-- Real-world usability
-- Scalable thinking
-
-I don’t just write code — I build **products**.
+- I build web applications with a focus on functionality and usability  
+- Currently learning full-stack development and system design  
+- Interested in AI/ML and backend systems  
+- Prefer writing clean and maintainable code  
 
 ---
 
-## 🧠 Tech Stack
+## Tech Stack
 
-### 🌐 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,javascript&theme=dark" />
-</p>
+### Frontend
+- React  
+- Vite  
+- Tailwind CSS  
+- HTML, CSS, JavaScript  
 
-React · Vite · TailwindCSS · JavaScript · Responsive UI  
+### Backend / AI
+- Node.js  
+- Python  
+- REST APIs  
+- OpenAI API (basic usage)  
 
----
+### Database
+- PostgreSQL  
+- Supabase  
+- Firebase  
 
-### 🤖 AI & Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,python&theme=dark" />
-</p>
-
-OpenAI API · RAG Systems · Supabase · REST APIs · Vector Databases  
-
----
-
-### 🗄️ Database
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,firebase&theme=dark" />
-</p>
-
-PostgreSQL · Supabase · Firebase  
+### Tools
+- Git & GitHub  
+- Linux  
+- Vercel  
+- Docker (basic)  
 
 ---
 
-### 🧰 Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vercel,docker&theme=dark" />
-</p>
+## Currently Learning
 
-Git · GitHub · Linux · Vercel · Deployment Workflows  
-
----
-
-## 🧠 Currently Learning
-
-```text
-✔ Advanced Prompt Engineering
-✔ AI System Design
-✔ SaaS Architecture
-✔ Authentication Systems
-✔ Scalable Backend Patterns
-✔ Startup Execution Strategy
-```
+- Backend architecture  
+- Authentication systems  
+- Scalable application design  
+- AI/ML fundamentals  
 
 ---
 
-## 🎯 My Ambition
+## Projects
 
-To build powerful AI-driven platforms that:
-
-- Help people solve real problems
-- Combine technology + philosophy
-- Turn ideas into scalable digital products
-- Eventually grow into a tech startup
+- Web-based Chess Game  
+- Prediction-based tools  
+- Small full-stack applications  
 
 ---
 
-## 🌟 Vision
+## Contact
 
-I believe AI is not just automation —  
-it’s a tool to amplify human clarity, creativity, and consciousness.
-
----
-
-## 📫 Connect With Me
-
-- GitHub: https://github.com/your-username
-- LinkedIn: (Add your link here)
-- Portfolio: (Add later)
+- GitHub: https://github.com/your-username  
+- LinkedIn: (add your link)  
 
 ---
-
-⭐ If you like meaningful tech & AI innovation — let's build something powerful.
