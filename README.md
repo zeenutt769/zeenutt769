@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Amit Mohanta 👋</h1>
-<h3 align="center">Full-Stack Developer (Learning) | Interested in AI & Web Development</h3>
+<h3 align="center">Full-Stack Developer (Learning) | AI & Web Development</h3>
 
 ---
 
@@ -15,27 +15,33 @@
 ## Tech Stack
 
 ### Frontend
-- React  
-- Vite  
-- Tailwind CSS  
-- HTML, CSS, JavaScript  
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,javascript" />
+</p>
 
 ### Backend / AI
-- Node.js  
-- Python  
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,python" />
+</p>
+
 - REST APIs  
 - OpenAI API (basic usage)  
 
+---
+
 ### Database
-- PostgreSQL  
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,firebase" />
+</p>
+
 - Supabase  
-- Firebase  
+
+---
 
 ### Tools
-- Git & GitHub  
-- Linux  
-- Vercel  
-- Docker (basic)  
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vercel,docker" />
+</p>
 
 ---
 
@@ -48,17 +54,11 @@
 
 ---
 
-## Projects
 
-- Web-based Chess Game  
-- Prediction-based tools  
-- Small full-stack applications  
-
----
 
 ## Contact
 
-- GitHub: https://github.com/your-username  
-- LinkedIn: (add your link)  
+- GitHub: https://github.com/zeenutt769  
+- LinkedIn: www.linkedin.com/in/amit-mohanta1410  
 
 ---
